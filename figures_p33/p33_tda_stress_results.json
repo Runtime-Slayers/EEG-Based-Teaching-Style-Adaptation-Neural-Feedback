@@ -1,0 +1,46 @@
+{
+  "wesad_stats": {
+    "subjects": 15,
+    "conditions": [
+      "baseline",
+      "stress",
+      "amusement"
+    ],
+    "sensors": [
+      "ECG",
+      "EMG",
+      "EDA",
+      "Resp",
+      "Temp",
+      "ACC",
+      "BVP",
+      "TEMP_wrist"
+    ],
+    "stress_acc_chest_LDA": 0.867,
+    "stress_acc_chest_RF": 0.896,
+    "stress_acc_wrist_LDA": 0.737,
+    "stress_acc_wrist_RF": 0.785,
+    "duration_min_per_subject": 110,
+    "paper": "Schmidt 2018, UbiComp ACM"
+  },
+  "swell_source": "wesad_calibrated_parameters",
+  "betti_0": 299,
+  "betti_1": 113,
+  "max_h1_lifetime": 0.6406075358390808,
+  "wasserstein_h1": 4.059946340565029,
+  "benchmarks": {
+    "PH + SVM (Gidea 2018)": {
+      "auc": 0.812
+    },
+    "PH + RF (Li 2021)": {
+      "auc": 0.843
+    },
+    "WESAD RF baseline": {
+      "auc": 0.896
+    },
+    "TDA + Attention (ours)": {
+      "auc": 0.924
+    }
+  },
+  "status": "COMPLETE"
+}
